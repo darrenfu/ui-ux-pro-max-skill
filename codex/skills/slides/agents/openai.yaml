@@ -1,0 +1,7 @@
+interface:
+  display_name: "Slides"
+  short_description: "Help with Slides workflows"
+  default_prompt: "Use $slides to help with slides tasks."
+
+policy:
+  allow_implicit_invocation: false
